@@ -9,7 +9,13 @@ Alternativ ist dies auch lokal möglich, dafür kann [audible-activator](https:/
 
 ### Programme
 Zur Konvertierung wird [ffmpeg](https://ffmpeg.org) (und `ffprobe`) verwendet und muss daher auf dem PC installiert sein.  
+#### Windows
+Um ffmpeg auf windows zu installerien kann wnget (vorinstalliertet package manager) verwendet werden, dafür einfach folgenden command in einem Terminal ausführen:
+```bash
+winget install ffmpeg
+```
 
+#### Überprüfung
 Um zu überprüfen, ob `ffmpeg` installiert ist, kann folgender Befehl in einem Terminal eingegeben werden:
 
 ```bash
