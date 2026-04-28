@@ -16,3 +16,8 @@ cover.png
 
 # macOS
 .DS_Store
+.vscode
+
+# build and distribution directories
+build
+dist
